@@ -75,7 +75,7 @@ export const teamMembers: TeamMember[] = [
   {
     name: 'Alexandre Silva',
     role: 'CEO e Fundador',
-    image: 'https://i.imgur.com/UjwRk5P.jpeg'
+    image: 'https://i.postimg.cc/KctnFzBW/ALEXANDRE.png'
   },
   {
     name: 'Artur Valentin',
