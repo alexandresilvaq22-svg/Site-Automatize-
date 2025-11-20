@@ -4,7 +4,7 @@ import { WHATSAPP_LINK } from '../constants';
 
 export const Hero: React.FC = () => {
   return (
-    <section id="inicio" className="relative bg-gradient-to-br from-blue-50 to-sky-100 pt-32 pb-20 sm:pt-40 sm:pb-28 text-center">
+    <section id="inicio" className="relative bg-gradient-to-br from-blue-50 to-sky-100 pt-40 pb-20 sm:pt-48 sm:pb-28 text-center">
       <div className="container mx-auto px-4 sm:px-6 lg:px-8">
         <h1 className="text-4xl sm:text-5xl lg:text-6xl font-extrabold text-primary tracking-tighter">
           Transforme Sua Clínica Odontológica com Automatizações Inteligentes

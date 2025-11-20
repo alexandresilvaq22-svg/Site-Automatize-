@@ -8,7 +8,7 @@ export const Contact: React.FC = () => {
     <Section id="contato" title="Entre em Contato" className="bg-gradient-to-br from-blue-50 to-sky-100">
       <div className="max-w-3xl mx-auto text-center">
         <p className="text-lg text-slate-600 leading-relaxed mb-8">
-          Estamos prontos para ajudar sua clínica odontológica a alcançar o próximo nível. Ligue para nós no <span className="font-semibold text-primary">84 97400-9520</span> ou envie uma mensagem para discutirmos como podemos personalizar soluções de IA para você.
+          Estamos prontos para ajudar sua clínica odontológica a alcançar o próximo nível. Ligue para nós no <span className="font-semibold text-primary">84 9452-6248</span> ou envie uma mensagem para discutirmos como podemos personalizar soluções de IA para você.
         </p>
         <a
           href={WHATSAPP_LINK}

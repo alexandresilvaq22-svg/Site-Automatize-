@@ -1,9 +1,10 @@
+
 import React, { useState, useEffect } from 'react';
 import { navLinks } from '../constants';
 
 const Logo: React.FC = () => (
   <div className="flex items-center space-x-3">
-    <img src="https://i.postimg.cc/2yjv2dyv/Posts-Sorte-Nordeste-(1).png" alt="Automatize+ Logo" className="h-16 w-16 object-contain" />
+    <img src="https://i.postimg.cc/2yjv2dyv/Posts-Sorte-Nordeste-(1).png" alt="Automatize+ Logo" className="h-24 w-24 object-contain" />
     <div>
       <h1 className="text-2xl sm:text-3xl font-bold text-primary tracking-wide">AUTOMATIZE+</h1>
       <p className="text-sm text-secondary font-medium">MAIS TEMPO, MAIS VENDA, MAIS RESULTADO</p>
@@ -42,7 +43,7 @@ export const Header: React.FC = () => {
   return (
     <header className={`fixed top-0 left-0 w-full z-50 transition-all duration-300 ${isScrolled ? 'bg-white/80 backdrop-blur-sm shadow-md' : 'bg-transparent'}`}>
       <div className="container mx-auto px-4 sm:px-6 lg:px-8">
-        <div className="flex items-center justify-between h-20">
+        <div className="flex items-center justify-between h-28">
           <a href="#inicio" aria-label="Página Inicial" onClick={(e) => handleNavClick(e, '#inicio')}>
             <Logo />
           </a>

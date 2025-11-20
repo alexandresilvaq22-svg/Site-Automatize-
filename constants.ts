@@ -1,12 +1,12 @@
+
 import type { NavLink, Service, Benefit, TeamMember } from './types';
 
-export const WHATSAPP_LINK = "https://wa.me/5584974009520?text=Olá,%20gostaria%20de%20saber%20mais%20sobre%20as%20soluções%20de%20IA%20para%20clínicas%20odontológicas.";
+export const WHATSAPP_LINK = "https://wa.me/558494526248?text=Olá,%20gostaria%20de%20saber%20mais%20sobre%20as%20soluções%20de%20IA%20para%20clínicas%20odontológicas.";
 
 export const navLinks: NavLink[] = [
   { href: '#sobre', label: 'Sobre Nós' },
   { href: '#servicos', label: 'Serviços' },
   { href: '#beneficios', label: 'Benefícios' },
-  { href: '#equipe', label: 'Equipe' },
   { href: '#contato', label: 'Contato' },
 ];
 
@@ -14,27 +14,27 @@ export const services: Service[] = [
   {
     title: 'Automação de Agendamentos',
     description: 'Sistemas inteligentes que gerenciam marcações, lembretes e cancelamentos, integrando com calendários e WhatsApp.',
-    icon: 'CalendarDaysIcon'
+    icon: 'CalendarClockIcon'
   },
   {
     title: 'Agentes de IA para Atendimento',
     description: 'Chatbots e assistentes virtuais que respondem consultas 24/7, qualificam leads e agendam consultas.',
-    icon: 'ChatBubbleLeftRightIcon'
+    icon: 'ChatSparklesIcon'
   },
   {
     title: 'Gestão de Prontuários',
     description: 'Automatização de registros médicos, análise de dados e relatórios personalizados para otimizar o fluxo de trabalho.',
-    icon: 'DocumentChartBarIcon'
+    icon: 'ClipboardDocumentListIcon'
   },
   {
     title: 'Análise de Dados Odontológicos',
     description: 'IA para prever tendências, otimizar estoques de materiais e melhorar a tomada de decisões baseada em dados.',
-    icon: 'ChartPieIcon'
+    icon: 'PresentationChartLineIcon'
   },
   {
     title: 'Integração com Sistemas Existentes',
     description: 'Conexão de ferramentas de IA com softwares odontológicos populares para uma transição suave e eficiente.',
-    icon: 'PuzzlePieceIcon'
+    icon: 'ServerStackIcon'
   }
 ];
 
@@ -42,7 +42,7 @@ export const benefits: Benefit[] = [
   {
     title: 'Eficiência Aumentada',
     description: 'Reduza o tempo gasto em tarefas administrativas em até 50%, permitindo mais foco em tratamentos.',
-    icon: 'RocketLaunchIcon'
+    icon: 'TrendingUpIcon'
   },
   {
     title: 'Redução de Custos',
@@ -80,13 +80,11 @@ export const teamMembers: TeamMember[] = [
   {
     name: 'Artur Valentin',
     role: 'Sócio e Diretor Técnico',
-    // Use uma imagem genérica profissional para placeholders.
     image: 'https://picsum.photos/seed/arturvalentin/400/400'
   },
   {
     name: 'Carlos Daniel',
     role: 'Sócio e Diretor de Operações',
-    // Use uma imagem genérica profissional para placeholders.
     image: 'https://picsum.photos/seed/carlosdaniel/400/400'
   }
 ];
