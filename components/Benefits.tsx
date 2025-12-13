@@ -6,7 +6,7 @@ import { Icon } from './Icon';
 
 export const Benefits: React.FC = () => {
   return (
-    <Section id="beneficios" title="Por que Automatizar?" subtitle="Resultados reais para clínicas que buscam excelência." className="bg-white">
+    <Section id="beneficios" title="Por que Automatizar?" subtitle="Resultados reais para empresas que buscam escalar vendas e atendimento." className="bg-white">
       <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-x-8 gap-y-12">
         {benefits.map((benefit, index) => (
           <div key={index} className="flex flex-col items-start p-6 rounded-xl hover:bg-slate-50 transition-colors duration-300 border border-transparent hover:border-slate-100">

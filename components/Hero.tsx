@@ -15,16 +15,16 @@ export const Hero: React.FC = () => {
       <div className="container mx-auto px-4 sm:px-6 lg:px-8 relative z-10 pt-20">
         <div className="max-w-4xl mx-auto text-center animate-fade-in-up">
           <div className="inline-block mb-6 px-4 py-1.5 rounded-full border border-blue-500/30 bg-blue-500/10 backdrop-blur-sm">
-            <span className="text-blue-400 font-semibold text-sm tracking-wider uppercase">Inovação em Odontologia</span>
+            <span className="text-blue-400 font-semibold text-sm tracking-wider uppercase">Especialistas em Automação</span>
           </div>
           
           <h1 className="text-4xl sm:text-6xl lg:text-7xl font-extrabold text-white tracking-tight leading-tight mb-6">
-            Otimize sua Clínica com <br />
-            <span className="text-gradient">Inteligência Artificial</span>
+            Transforme seu WhatsApp em uma <br />
+            <span className="text-gradient">Máquina de Vendas</span>
           </h1>
           
           <p className="mt-6 max-w-2xl mx-auto text-lg sm:text-xl text-slate-300 leading-relaxed">
-            Automatize agendamentos, reduza custos e ofereça um atendimento 24/7. A tecnologia do futuro, aplicada hoje no seu negócio.
+            Automatize o atendimento, qualifique leads e feche negócios 24/7 com a inteligência artificial da Automatize+.
           </p>
           
           <div className="mt-10 flex flex-col sm:flex-row gap-4 justify-center">
@@ -34,7 +34,7 @@ export const Hero: React.FC = () => {
               rel="noopener noreferrer"
               className="px-8 py-4 bg-accent hover:bg-accent-hover text-white font-bold rounded-lg shadow-lg shadow-blue-500/25 transition-all duration-300 transform hover:-translate-y-1"
             >
-              Começar Transformação
+              Falar com Especialista
             </a>
             <a
               href="#servicos"

@@ -12,10 +12,10 @@ export const Contact: React.FC = () => {
            <div className="absolute bottom-0 right-0 translate-x-1/2 translate-y-1/2 w-80 h-80 bg-accent rounded-full mix-blend-overlay filter blur-3xl opacity-20"></div>
            
            <div className="relative z-10 max-w-3xl mx-auto">
-             <h2 className="text-3xl sm:text-4xl font-bold text-white mb-6">Pronto para modernizar sua clínica?</h2>
+             <h2 className="text-3xl sm:text-4xl font-bold text-white mb-6">Pronto para escalar seu negócio?</h2>
              <p className="text-lg text-blue-100 mb-10 leading-relaxed">
-               Não deixe sua clínica parada no tempo. A tecnologia está aqui para trabalhar por você.
-               Fale conosco e descubra o plano ideal para o seu negócio.
+               Não perca mais vendas por demora no atendimento. A tecnologia está aqui para trabalhar por você 24 horas por dia.
+               Fale conosco e descubra o plano ideal para sua empresa.
              </p>
              
              <div className="flex flex-col sm:flex-row items-center justify-center gap-6">

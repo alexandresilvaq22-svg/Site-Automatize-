@@ -18,7 +18,7 @@ export const Services: React.FC = () => {
         <div className="text-center mb-16">
           <h2 className="text-3xl sm:text-4xl font-bold text-white tracking-tight mb-4">Soluções Tecnológicas</h2>
           <p className="max-w-2xl mx-auto text-lg text-slate-400">
-            Ferramentas avançadas para colocar sua clínica no piloto automático.
+            Ferramentas avançadas para colocar sua empresa no piloto automático.
           </p>
         </div>
 
